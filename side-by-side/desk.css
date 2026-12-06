@@ -50,6 +50,9 @@ details p, details ul { margin: .45rem 0; }
 .btn:hover:not(:disabled) { filter: brightness(.92); }
 .btn:disabled { cursor: default; opacity: .54; }
 .warmup { padding: 7px 9px; border: 1px dashed #bca6d0; border-radius: 7px; background: #fffaf4; font-size: .85rem; }
+.warmup + .warmup { margin-top: 6px; }
+.showcase-mini-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 8px; }
+.tour-mini-photo { margin: 6px 0; }
 .study-tabs { display: flex; gap: 7px; flex-wrap: wrap; margin: 12px 0 8px; }
 .study-tabs .btn { min-height: 42px; }
 .study-tabs .btn[aria-pressed="true"] { color: white; background: var(--purple); }

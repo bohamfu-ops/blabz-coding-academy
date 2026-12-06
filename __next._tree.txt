@@ -1,3 +1,3 @@
-:HL["/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","style"]
+:HL["/blabz-coding-academy/_next/static/chunks/0pzfl9ox31i6w.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"xtcF4BYXpszHqPHWoJDMH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"X9ZNgyW_oHg6WxcZnR_Q6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

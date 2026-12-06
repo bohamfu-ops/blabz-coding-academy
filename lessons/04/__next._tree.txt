@@ -1,5 +1,5 @@
-:HL["/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","style"]
+:HL["/blabz-coding-academy/_next/static/chunks/0pzfl9ox31i6w.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"04","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"lessons","h":96,"c":"$Q2"}]]
-0:{"b":"xtcF4BYXpszHqPHWoJDMH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"X9ZNgyW_oHg6WxcZnR_Q6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

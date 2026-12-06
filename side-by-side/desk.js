@@ -53,6 +53,8 @@ function showLesson() {
   $("brief").textContent = deck.brief;
   $("starter").href = `../scratch/${deck.id}/starter.sb3`;
   $("starter").download = `coding-academy-${deck.id}-starter.sb3`;
+  $("env-guide").hidden = deck.id !== "01";
+  $("env-guide").open = false;
   $("warmup").hidden = deck.id !== "01";
   $("warmup").open = false;
   $("practice-files").hidden = !lessonNotes[deck.id];
