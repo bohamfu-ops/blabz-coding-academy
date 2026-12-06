@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcf6e9">
+  <title>雙視窗任務卡｜Coding Academy</title>
+  <link rel="stylesheet" href="./desk.css">
+  <script defer src="./missions.js"></script>
+  <script defer src="./lesson-notes.js"></script>
+  <script defer src="./scratch-steps.js"></script>
+  <script defer src="./notes-view.js"></script>
+  <script defer src="./desk.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#chapter">跳到本課</a>
+  <header class="top">
+    <div class="brand"><span class="mark" aria-hidden="true">↳</span><strong>Coding Academy</strong></div>
+  </header>
+  <main class="desk">
+    <div class="setup">
+      <div class="windows" aria-label="視窗擺法"><span>左側 · Scratch</span><span>右側 · 任務卡</span></div>
+      <details>
+        <summary>怎麼排視窗？</summary>
+        <p>已開 Scratch 時，把原本的分頁拖成獨立視窗，保留你正在做的作品。讓 Scratch 在左，任務卡在右。有兩台螢幕時，各放一個視窗。</p>
+        <ul>
+          <li>Mac：把游標移到視窗左上角的綠色按鈕，選左側或右側。也可手動縮放和移動視窗。</li>
+          <li>Windows：先選 Scratch 視窗，按 Win + ←。再選任務卡視窗，按 Win + →。</li>
+        </ul>
+        <p>Scratch 如果太擠，選舞台上方的「小舞台」，或把左邊加寬。可以從左 65%、右 35% 試起。</p>
+        <p>畫面是英文時，到「Settings → Language → 繁體中文」切換。開檔用「檔案 → Load from your computer」，另存用「下載到你的電腦」（Save to your computer）。</p>
+      </details>
+    </div>
+    <div class="course-row">
+      <label for="lesson">選擇課堂</label>
+      <select id="lesson"></select>
+    </div>
+    <section class="cover" aria-labelledby="chapter">
+      <div>
+        <p class="kicker" id="chapter-number">雙視窗任務卡</p>
+        <h1 id="chapter" tabindex="-1">Scratch → Python</h1>
+        <p id="brief">左邊做 Scratch，右邊跟著任務卡。</p>
+      </div>
+      <svg class="bot" viewBox="0 0 112 100" aria-hidden="true">
+        <path d="M18 81 4 76m90-61 12-7m-5 42 9 2" fill="none" stroke="#8363ae" stroke-width="4" stroke-linecap="round"/>
+        <path d="M52 26V13M20 59 11 65m82-6 8 6M41 83v9m28-9v9" fill="none" stroke="#271e3a" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="52" cy="10" r="6" fill="#ffce71" stroke="#271e3a" stroke-width="3"/>
+        <rect x="26" y="55" width="61" height="29" rx="12" fill="#91d9b5" stroke="#271e3a" stroke-width="3"/>
+        <rect x="19" y="24" width="74" height="42" rx="16" fill="#fff8dd" stroke="#271e3a" stroke-width="3"/>
+        <rect x="26" y="31" width="60" height="29" rx="11" fill="#2f2744"/>
+        <path d="M39 44h6m22 0h6M51 50q5 5 10 0" fill="none" stroke="#e8dcff" stroke-width="3" stroke-linecap="round"/>
+        <path d="m55 68 2 5 5 1-4 3v5l-4-3-4 3v-5l-4-3 5-1z" fill="#ffe39d"/>
+      </svg>
+    </section>
+    <section class="launch" aria-label="開始 Scratch 實作">
+      <a class="btn solid" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener">開啟 Scratch <span aria-hidden="true">↗</span></a>
+      <a id="starter" class="btn outline" download>取起始檔 .sb3 <span aria-hidden="true">↓</span></a>
+      <small>到 Scratch 選「檔案 → Load from your computer」。</small>
+    </section>
+    <details id="warmup" class="warmup" hidden>
+      <summary>畫面上已經有小貓？先做 1 分鐘暖身</summary>
+      <p>點一下你接好的藍色「轉 15 度 → 移動 10 步」。猜小貓是先轉還是先走，再點一次確認。想讓綠旗啟動這串積木，就從黃色「事件」（Events）拉出「當綠旗被點擊」，接在最上面。</p>
+      <p>先用「下載到你的電腦」留一份小貓作品。準備好後，再開本課的阿波起始檔。</p>
+    </details>
+    <nav class="study-tabs" id="study-tabs" aria-label="課堂活動" hidden>
+      <button id="study-tab" class="btn outline" type="button" aria-controls="study-panel">先看講解與範例</button>
+      <button id="practice-tab" class="btn outline" type="button" aria-controls="practice-panel">再動手做</button>
+    </nav>
+    <section class="study-panel" id="study-panel" aria-labelledby="study-title" hidden>
+      <h2 id="study-title" tabindex="-1">上課講解</h2>
+      <div id="study-concepts" class="study-concepts"></div>
+      <h3>先猜，再揭曉</h3>
+      <p class="study-intro">看一遍做法，先說你的猜測，再打開解析。選幾個到左邊試。</p>
+      <div id="study-examples" class="study-examples"></div>
+      <button id="start-practice" class="btn solid" type="button">開始實作 →</button>
+    </section>
+    <div id="practice-panel">
+    <nav class="progress" aria-label="任務進度">
+      <div class="progress-title"><strong id="progress-count">任務進度</strong><span id="progress-note"></span></div>
+      <div id="steps" class="step-buttons"></div>
+    </nav>
+    <article id="mission" class="mission" aria-labelledby="task-title">
+      <p class="kicker" id="task-number"></p>
+      <h2 id="task-title" tabindex="-1"></h2>
+      <section id="prediction" class="prediction" aria-label="先猜一猜">
+        <strong>先猜一猜</strong>
+        <p id="question"></p>
+        <div id="choices" class="choices"></div>
+        <p id="feedback" class="feedback" role="status"></p>
+      </section>
+      <h3>← 到左邊 Scratch 試</h3>
+      <section class="scratch-steps" id="scratch-steps" aria-label="Scratch 實際畫面" hidden>
+        <div class="scratch-step-picker" id="scratch-step-picker" role="group" aria-label="Scratch 圖解步驟"></div>
+        <figure class="scratch-frame" id="scratch-frame">
+          <figcaption aria-live="polite" aria-atomic="true">
+            <strong id="scratch-frame-title"></strong>
+            <p id="scratch-frame-instruction"></p>
+          </figcaption>
+          <a class="scratch-frame-link" id="scratch-frame-link" target="_blank" rel="noopener" aria-label="放大目前的 Scratch 截圖（新分頁）">
+            <img id="scratch-frame-image" alt="" decoding="async">
+            <span>放大截圖 ↗</span>
+          </a>
+        </figure>
+      </section>
+      <div id="blocks" class="blocks" aria-label="積木位置與名稱"></div>
+      <ol id="actions"></ol>
+      <div class="check"><strong>過關線索</strong><p id="check"></p></div>
+      <details id="hint">
+        <summary>卡住了？翻開提示</summary>
+        <p id="hint-text"></p>
+      </details>
+      <details id="python">
+        <summary>同一個想法，換成 Python</summary>
+        <pre id="python-code"><code></code></pre>
+        <p id="python-note"></p>
+        <form class="python-lab" id="python-lab" hidden>
+          <fieldset id="lab-speech" hidden>
+            <legend>換一句台詞</legend>
+            <label for="speech-text">阿波的新台詞</label>
+            <input id="speech-text" type="text" maxlength="60">
+          </fieldset>
+          <fieldset id="lab-route" hidden>
+            <legend>試一條補給路線</legend>
+            <label for="route-keys">用空格分開 w 上、a 左、s 下、d 右</label>
+            <input id="route-keys" type="text" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </fieldset>
+          <fieldset id="lab-dance" hidden>
+            <legend>試一組回合與節奏</legend>
+            <div class="lab-settings">
+              <label for="dance-rounds">回合數
+                <select id="dance-rounds"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+              </label>
+              <label for="dance-delay"><span id="dance-delay-label">每次等待</span>
+                <select id="dance-delay"><option value="0.2">0.2 秒</option><option value="0.4">0.4 秒</option><option value="0.8">0.8 秒</option><option value="1">1 秒</option></select>
+              </label>
+              <label for="dance-delay-a" id="dance-delay-a-label" hidden>A 等待
+                <select id="dance-delay-a"><option value="0.2">0.2 秒</option><option value="0.4">0.4 秒</option><option value="0.8">0.8 秒</option><option value="1">1 秒</option></select>
+              </label>
+            </div>
+          </fieldset>
+          <fieldset id="lab-maze" hidden>
+            <legend>試一串迷宮指令</legend>
+            <label for="maze-keys">迷宮指令（w 上、a 左、s 下、d 右，以空白隔開）</label>
+            <input id="maze-keys" type="text" maxlength="160" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </fieldset>
+          <div class="lab-actions">
+            <button class="btn solid" type="submit">預覽輸出</button>
+            <a id="python-file" class="btn outline" download>下載 Python 檔 ↓</a>
+          </div>
+          <p class="lab-help">瀏覽器模擬 Python 的文字輸出。<span id="python-local-help" hidden></span></p>
+          <div id="lab-result" role="status">
+            <p id="lab-summary"></p>
+            <pre id="lab-output" aria-label="輸出預覽" hidden></pre>
+          </div>
+        </form>
+        <div id="practice-files" class="practice-files" hidden>
+          <a id="practice-file" class="btn outline" download>取 Python 練習檔 ↓</a>
+          <p id="practice-command">在練習檔所在資料夾開啟終端機。Mac 用 <code>python3 practice.py</code>，Windows 用 <code>py -3 practice.py</code>。修改後先存檔再重跑。</p>
+        </div>
+      </details>
+      <div class="mission-actions">
+        <button id="previous" class="btn outline" type="button">← 上一張</button>
+        <button id="complete" class="btn solid" type="button">我在 Scratch 做到了 ✓</button>
+        <button id="next" class="btn outline" type="button" hidden>下一張 →</button>
+      </div>
+    </article>
+    <section id="reward" class="reward" hidden aria-labelledby="badge">
+      <p class="kicker">★ 任務完成</p>
+      <h2 id="badge" tabindex="-1"></h2>
+      <p id="remix"></p>
+      <p>用 Scratch 的「檔案 → 下載到你的電腦」留一份作品。</p>
+      <p id="deliver" hidden></p>
+      <button id="next-lesson" class="btn solid" type="button">下一堂 →</button>
+    </section>
+    </div>
+    <footer id="status" role="status">完成一張任務卡，就自己蓋一個章。</footer>
+    <noscript><p>請開啟瀏覽器的 JavaScript，才能切換任務卡。</p></noscript>
+  </main>
+</body>
+</html>

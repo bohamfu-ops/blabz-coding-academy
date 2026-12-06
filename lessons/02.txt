@@ -1,0 +1,94 @@
+1:"$Sreact.fragment"
+2:"/blabz-coding-academy/_next/static/chunks/08mika-44sn50.js"
+3:"/blabz-coding-academy/_next/static/chunks/2ybrsgzlyv__-.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+15:I[68027,["$2"],"default",1]
+:HL["/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","style"]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lb",[["$","script","script-0",{"src":"/blabz-coding-academy/_next/static/chunks/2ybrsgzlyv__-.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"id","t":"d","k":"02","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"lessons","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","lessons","02"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/blabz-coding-academy/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant-TW","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要內容"}],["$","header",null,{"className":"masthead","children":["$","div",null,{"className":"shell mast-inner","children":[["$","$L4",null,{"className":"wordmark","href":"/","children":[["$","span",null,{"className":"logo-mark","aria-hidden":"true","children":"↳"}],["$","span",null,{"children":"Coding Academy"}]]}],["$","$L4",null,{"className":"header-link","href":"/#lessons","children":["課程地圖 ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"shell footer","children":[["$","strong",null,{"children":"Coding Academy"}],["$","span",null,{"children":"Scratch → Python · 程式入門教材"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"j4Dl5WTM8QoFjcH2vvlGR"}
+8:C
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+14:[["$","title","0",{"children":"用鍵盤操控角色｜Coding Academy"}],["$","meta","1",{"name":"description","content":"四堂程式入門課。從 Scratch 積木開始，試著用 Python 表達同一個想法。"}]]
+16:I[34105,["$2","$3"],"Coordinates"]
+17:Tc3b,<p>阿波需要你把補給送到 (40, 20)，之後還有一張到 (-40, 60) 的補給單。</p>
+<h2>看懂舞台地圖</h2>
+<p>座標先寫 x、再寫 y。x 管左右，y 管上下。原點 (0, 0) 在舞台中心。每按一次走 20 步。(-40, 20) 是左上，(40, -20) 是右下。</p>
+<table>
+<thead>
+<tr>
+<th>要走的方向</th>
+<th>Scratch 面向</th>
+<th>座標改變</th>
+<th>Python 字母</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>→</td>
+<td>90 度</td>
+<td>x 加 20</td>
+<td><code>d</code></td>
+</tr>
+<tr>
+<td>←</td>
+<td>-90 度</td>
+<td>x 減 20</td>
+<td><code>a</code></td>
+</tr>
+<tr>
+<td>↑</td>
+<td>0 度</td>
+<td>y 加 20</td>
+<td><code>w</code></td>
+</tr>
+<tr>
+<td>↓</td>
+<td>180 度</td>
+<td>y 減 20</td>
+<td><code>s</code></td>
+</tr>
+</tbody></table>
+<p>先去右側看「按上鍵卻往右」和「路線一的三站」。黃色積木決定哪個鍵會啟動。藍色積木決定往哪個方向走。複製時這兩塊都要檢查。</p>
+<h2>先跟做，再規劃路線</h2>
+<p>在課堂頁點「Scratch 截圖跟做」。左邊開 Scratch，右邊照 Step 1、Step 2 的紅圈找選單、積木和舞台結果。字太小就點圖放大。</p>
+<ol>
+<li>開起始檔，選「導航艇」。按綠旗回中心，按一次 →，應到 (20, 0)。</li>
+<li>複製右鍵的一整串三次，改成 ←、↑、↓。用方向表填角度，每串保留「移動 20 步」。</li>
+<li>四串的「移動」後接「碰到邊緣就反彈」。連按 → 觀察船頭在右側的變化。</li>
+<li>從中心走 →、→、↑。記下 (20, 0)、(40, 0)、(40, 20)。</li>
+<li>從中心改走 ↑、→、→。第一站會換成 (0, 20)，終點還是 (40, 20)。</li>
+</ol>
+<h2>Python 的位置怎麼更新？</h2>
+<pre><code class="language-python">x = 0
+y = 0
+x = x - 20
+print(x, y)
+y = y + 20
+print(x, y)
+</code></pre>
+<p>先在心中走一次。第一站是左一步的 (-20, 0)，第二站是左上方的 (-20, 20)。<code>y = y + 20</code> 是把現在的 y 加 20，再記回 y。</p>
+<p>到右側輸入 <code>d d w</code> 和 <code>w d d</code> 看預覽。在 Scratch 按一下鍵就走一步。在本課的 <code>comparison.py</code>，按 Enter 後才讀完一行指令。中央的路線可以比輸出。邊緣時，Scratch 看船的造型來反彈，Python 用一個點來看界線。</p>
+<h2>自己做三個任務</h2>
+<ol start="6">
+<li><strong>送西北補給。</strong> 規劃五步到 (-40, 60)。取 <code>practice.py</code>，已走到 (-20, 20)，你再補「左、上、上」。每次先改 x 或 y，再印一次，最後要看到 <code>-40 60</code>。</li>
+<li><strong>修上鍵。</strong> 先另存一份。把上鍵的面向故意改 90，測出錯的座標。再修好，核對按一次 ↑ 就到 (0, 20)。</li>
+<li><strong>加返航鍵。</strong> 另接一串「當按下空白鍵 → 移到 x: 0 y: 0 → 面向 90 度」。從兩個不同的位置測試返航。</li>
+</ol>
+<p>Mac 用 <code>python3 practice.py</code>，Windows 用 <code>py -3 practice.py</code>。交 <code>.sb3</code> 和兩條路的第一站、終點，再用一句話說出你修過哪一串積木。</p>
+b:["$","main",null,{"id":"main","className":"shell lesson theme-02","children":[["$","nav",null,{"className":"breadcrumbs","aria-label":"所在位置","children":[["$","$L4",null,{"href":"/#lessons","children":"課程地圖"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"children":["第 ","02"," 堂"]}]]}],["$","header",null,{"className":"lesson-banner","children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker ink-kicker","children":["LESSON ","02 / 導航"," · ",120," 分鐘"]}],["$","h1",null,{"children":"用鍵盤操控角色"}],["$","p",null,{"children":["今日作品｜",["$","strong",null,{"children":"鍵盤控制角色"}]]}],["$","ul",null,{"className":"topic-list","children":[["$","li","x/y 座標",{"children":"x/y 座標"}],["$","li","方向",{"children":"方向"}],["$","li","鍵盤事件",{"children":"鍵盤事件"}],["$","li","舞台邊界",{"children":"舞台邊界"}]]}]]}],["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 56 56","fill":"none","stroke":"currentColor","strokeWidth":"2.4","strokeLinecap":"round","strokeLinejoin":"round","children":[false,[["$","path",null,{"d":"M12 28h32M28 12v32m-5-28 5-5 5 5m-5 29 5-5m-5 5-5-5m17-17 5 5-5 5m-24-10-5 5 5 5"}],["$","circle",null,{"cx":"28","cy":"28","r":"3","fill":"currentColor"}]],false,false]}]]}],["$","nav",null,{"className":"lesson-nav","aria-label":"課堂章節","children":[["$","a",null,{"href":"#experiment","children":"互動實驗"}],["$","a",null,{"href":"#student","children":"動手做"}],["$","a",null,{"href":"#python","children":"Python 對照"}],["$","a",null,{"href":"#quiz","children":"小測驗"}],["$","a",null,{"href":"#homework","children":"回家練習"}],["$","a",null,{"href":"/blabz-coding-academy/side-by-side/index.html?lesson=02","children":"雙視窗任務卡 ↗"}],["$","a",null,{"href":"/blabz-coding-academy/side-by-side/index.html?lesson=02&view=practice","children":"Scratch 截圖跟做 ↗"}]]}],["$","div",null,{"className":"lesson-layout","children":[["$","aside",null,{"className":"sidebar","children":[["$","div",null,{"className":"side-box","children":[["$","h2",null,{"children":"作品下載"}],[["$","a","starter",{"className":"download","href":"/blabz-coding-academy/scratch/02/starter.sb3","download":true,"children":[["$","span",null,{"children":[["$","strong",null,{"children":"起始檔"}],["$","small",null,{"children":["從第一段積木開始"," · .sb3"]}]]}],["$","span",null,{"aria-hidden":"true","children":"↓"}]]}],["$","a","hints",{"className":"download","href":"/blabz-coding-academy/scratch/02/hints.sb3","download":true,"children":[["$","span",null,{"children":[["$","strong",null,{"children":"提示檔"}],["$","small",null,{"children":["卡住時看下一步"," · .sb3"]}]]}],["$","span",null,{"aria-hidden":"true","children":"↓"}]]}],["$","a","solution",{"className":"download","href":"/blabz-coding-academy/scratch/02/solution.sb3","download":true,"children":[["$","span",null,{"children":[["$","strong",null,{"children":"解答檔"}],["$","small",null,{"children":["完成後對照完整作品"," · .sb3"]}]]}],["$","span",null,{"aria-hidden":"true","children":"↓"}]]}]],["$","a",null,{"className":"scratch-link","href":"https://scratch.mit.edu/projects/editor/","target":"_blank","rel":"noreferrer","children":["開啟 Scratch 編輯器 ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":"（新分頁）"}]]}]]}],["$","div",null,{"className":"side-box objectives","children":[["$","h2",null,{"children":"這堂課你會"}],["$","ul",null,{"children":[["$","li","說出 x 與 y 增減時往哪走",{"children":"說出 x 與 y 增減時往哪走"}],["$","li","用四個方向鍵移動角色",{"children":"用四個方向鍵移動角色"}],["$","li","觀察角色碰到邊緣時的方向變化",{"children":"觀察角色碰到邊緣時的方向變化"}],["$","li","在 Python 預測並比較兩條路的第一站與終點",{"children":"在 Python 預測並比較兩條路的第一站與終點"}]]}]]}]]}],["$","div",null,{"className":"lesson-content","children":[["$","section",null,{"className":"section-box","id":"experiment","children":[["$","p",null,{"className":"kicker ink-kicker","children":"先猜一猜"}],["$","h2",null,{"children":"互動實驗"}],false,["$","$L16",null,{}],false,false]}],["$","section",null,{"className":"section-box","id":"student","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"動手做"}],["$","a",null,{"href":"/blabz-coding-academy/materials/02/student-guide.md","download":true,"children":"下載講義 ↓"}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$17"}}]]}],"$L18","$L19","$L1a"]}]]}],"$L1b"]}]
+1c:I[48595,["$2","$3"],"Quiz"]
+18:["$","section",null,{"className":"section-box","id":"python","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"Python 對照"}],["$","a",null,{"href":"/blabz-coding-academy/materials/02/comparison.py","download":true,"children":"下載程式 ↓"}]]}],["$","p",null,{"children":"先讀程式開頭的說明。下載後，從檔案所在資料夾開啟終端機，再輸入適合你的指令。"}],["$","ul",null,{"className":"python-commands","children":[["$","li",null,{"children":["macOS ",["$","code",null,{"children":"python3 comparison.py"}]]}],["$","li",null,{"children":["Windows ",["$","code",null,{"children":"py -3 comparison.py"}],"，也可用 ",["$","code",null,{"children":"python comparison.py"}]]}]]}],false,["$","details",null,{"className":"material-details","children":[["$","summary",null,{"children":"閱讀 Python 程式"}],["$","pre",null,{"children":["$","code",null,{"children":"\"\"\"Scratch 按方向鍵時會觸發積木。這裡按 Enter 才讀入一行。\nx 增加向右，y 增加向上。Python 將角色視為點，超過範圍就停在邊界。\nScratch 的「碰到邊緣就反彈」則會看造型，並改變角色方向。\n\"\"\"\n\nMOVES = {\"w\": (0, 20), \"a\": (-20, 0), \"s\": (0, -20), \"d\": (20, 0)}\n\n\ndef move(x, y, key):\n    dx, dy = MOVES[key]\n    return max(-240, min(240, x + dx)), max(-180, min(180, y + dy))\n\n\nif __name__ == \"__main__\":\n    keys = input(\"用 w 上、a 左、s 下、d 右。用空格分開，例如 d d w：\")\n    x, y = 0, 0\n    print(f\"起點 ({x}, {y})\")\n    for key in keys.lower().split():\n        if key in MOVES:\n            x, y = move(x, y, key)\n            print(f\"{key} → ({x}, {y})\")\n        else:\n            print(f\"略過 {key}，請用 w、a、s、d。\")\n"}]}]]}],["$","p",null,{"className":"material-details","children":[["$","a",null,{"href":"/blabz-coding-academy/materials/02/practice.py","download":true,"children":"取 Python 練習檔 ↓"}],"。先跑原版，再依講義修改並重跑。"]}]]}]
+19:["$","section",null,{"className":"section-box","id":"quiz","children":[["$","h2",null,{"children":"小測驗"}],["$","p",null,{"children":"選好四題，再按「看看答案」。"}],["$","$L1c",null,{"questions":[{"id":"02-1","prompt":"從中心往上 20 步，哪一個數字改變？","choices":["x 變 20","y 變 20","y 變 -20"],"answer":1,"explanation":"上方的 y 會增加，x 保持 0。"},{"id":"02-2","prompt":"從 (0, 0) 在 Scratch 按右、右、上，或在本課 Python 輸入 d d w，最後在哪裡？","choices":["(20, 40)","(-40, 20)","(40, 20)"],"answer":2,"explanation":"右鍵與 d 都讓 x 加 20，上鍵與 w 都讓 y 加 20。這條路在舞台中央，結果相同。"},{"id":"02-3","prompt":"Scratch 的 90 度指哪裡？","choices":["右","上","下"],"answer":0,"explanation":"Scratch 的 0 度朝上，90 度朝右。"},{"id":"02-4","prompt":"碰到舞台邊緣後，要改變方向該加什麼？","choices":["切換造型","碰到邊緣就反彈","等待 1 秒"],"answer":1,"explanation":"反彈積木在碰邊時改變方向，平常移動時不會反彈。"}]}]]}]
+1a:["$","section",null,{"className":"section-box","id":"homework","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"回家練習"}],["$","a",null,{"href":"/blabz-coding-academy/materials/02/homework.md","download":true,"children":"下載作業 ↓"}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"<p>預計 20–30 分鐘。另存一份導航艇，把補給改送到 (60, -40)。</p>\n<ol>\n<li>規劃兩條路，每條都從原點出發。第一條可先往右，第二條先往下。每個方向鍵走 20，兩條都要正好到收件點。</li>\n<li>在 Scratch 實際駕駛，記下兩條路的第一站和終點。用 w、a、s、d 把方向改寫成字母，用右側預覽或 <code>comparison.py</code> 驗證。</li>\n<li>回顧課堂的返航鍵。如果你有做這個功能，從收件點按空白鍵，確認回到 (0, 0)。沒做過可照任務 8 嘗試。</li>\n<li>加分挑戰。設計一條會經過中心右上方，再到右下方收件點的路線。把中途停靠點也寫進紀錄。</li>\n</ol>\n<p>交 <code>.sb3</code> 和「路線、第一站、終點」三欄紀錄。至少寫完兩條路。</p>\n"}}]]}]
+1b:["$","nav",null,{"className":"lesson-pagination","aria-label":"切換課程","children":[["$","$L4",null,{"href":"/lessons/01","children":["← ","01"," ","自我介紹動畫"]}],["$","$L4",null,{"href":"/lessons/03","children":["03"," ","跳舞機器人"," →"]}]]}]

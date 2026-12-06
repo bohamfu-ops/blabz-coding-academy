@@ -1,0 +1,76 @@
+1:"$Sreact.fragment"
+2:"/blabz-coding-academy/_next/static/chunks/08mika-44sn50.js"
+3:"/blabz-coding-academy/_next/static/chunks/2ybrsgzlyv__-.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","style"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"shell lesson theme-03","children":[["$","nav",null,{"className":"breadcrumbs","aria-label":"所在位置","children":[["$","$L4",null,{"href":"/#lessons","children":"課程地圖"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"children":["第 ","03"," 堂"]}]]}],["$","header",null,{"className":"lesson-banner","children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker ink-kicker","children":["LESSON ","03 / 節拍"," · ",120," 分鐘"]}],["$","h1",null,{"children":"編一段機器人舞步"}],["$","p",null,{"children":["今日作品｜",["$","strong",null,{"children":"跳舞機器人"}]]}],["$","ul",null,{"className":"topic-list","children":[["$","li","重複",{"children":"重複"}],["$","li","等待",{"children":"等待"}],["$","li","造型切換",{"children":"造型切換"}],["$","li","動畫",{"children":"動畫"}]]}]]}],["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 56 56","fill":"none","stroke":"currentColor","strokeWidth":"2.4","strokeLinecap":"round","strokeLinejoin":"round","children":[false,false,[["$","path",null,{"d":"M12 24V14h26l7 6-7 6m7 6v10H19l-7-6 7-6"}],["$","path",null,{"d":"M45 20H25M12 36h20"}]],false]}]]}],["$","nav",null,{"className":"lesson-nav","aria-label":"課堂章節","children":[["$","a",null,{"href":"#experiment","children":"互動實驗"}],["$","a",null,{"href":"#student","children":"動手做"}],["$","a",null,{"href":"#python","children":"Python 對照"}],["$","a",null,{"href":"#quiz","children":"小測驗"}],["$","a",null,{"href":"#homework","children":"回家練習"}],["$","a",null,{"href":"/blabz-coding-academy/side-by-side/index.html?lesson=03","children":"雙視窗任務卡 ↗"}],["$","a",null,{"href":"/blabz-coding-academy/side-by-side/index.html?lesson=03&view=practice","children":"Scratch 截圖跟做 ↗"}]]}],["$","div",null,{"className":"lesson-layout","children":[["$","aside",null,{"className":"sidebar","children":[["$","div",null,{"className":"side-box","children":[["$","h2",null,{"children":"作品下載"}],[["$","a","starter",{"className":"download","href":"/blabz-coding-academy/scratch/03/starter.sb3","download":true,"children":[["$","span",null,{"children":[["$","strong",null,{"children":"起始檔"}],["$","small",null,{"children":["從第一段積木開始"," · .sb3"]}]]}],["$","span",null,{"aria-hidden":"true","children":"↓"}]]}],["$","a","hints",{"className":"download","href":"/blabz-coding-academy/scratch/03/hints.sb3","download":true,"children":["$Lf","$L10"]}],"$L11"],"$L12"]}],"$L13"]}],"$L14"]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"03","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lessons","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","precedence":"next"}],["$","script","script-0",{"src":"/blabz-coding-academy/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"zh-Hant-TW","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要內容"}],["$","header",null,{"className":"masthead","children":["$","div",null,{"className":"shell mast-inner","children":[["$","$L4",null,{"className":"wordmark","href":"/","children":[["$","span",null,{"className":"logo-mark","aria-hidden":"true","children":"↳"}],["$","span",null,{"children":"Coding Academy"}]]}],["$","$L4",null,{"className":"header-link","href":"/#lessons","children":["課程地圖 ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"shell footer","children":[["$","strong",null,{"children":"Coding Academy"}],["$","span",null,{"children":"Scratch → Python · 程式入門教材"}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"編一段機器人舞步｜Coding Academy"}],["$","meta","1",{"name":"description","content":"四堂程式入門課。從 Scratch 積木開始，試著用 Python 表達同一個想法。"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$8"}},"a":"$@1f","u":"$@20","b":"j4Dl5WTM8QoFjcH2vvlGR"}
+21:I[34105,["$2","$3"],"Loops"]
+23:I[48595,["$2","$3"],"Quiz"]
+25:I[97367,["$2"],"OutletBoundary"]
+f:["$","span",null,{"children":[["$","strong",null,{"children":"提示檔"}],["$","small",null,{"children":["卡住時看下一步"," · .sb3"]}]]}]
+10:["$","span",null,{"aria-hidden":"true","children":"↓"}]
+11:["$","a","solution",{"className":"download","href":"/blabz-coding-academy/scratch/03/solution.sb3","download":true,"children":[["$","span",null,{"children":[["$","strong",null,{"children":"解答檔"}],["$","small",null,{"children":["完成後對照完整作品"," · .sb3"]}]]}],["$","span",null,{"aria-hidden":"true","children":"↓"}]]}]
+12:["$","a",null,{"className":"scratch-link","href":"https://scratch.mit.edu/projects/editor/","target":"_blank","rel":"noreferrer","children":["開啟 Scratch 編輯器 ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":"（新分頁）"}]]}]
+13:["$","div",null,{"className":"side-box objectives","children":[["$","h2",null,{"children":"這堂課你會"}],["$","ul",null,{"children":[["$","li","指出哪些積木在重複框裡",{"children":"指出哪些積木在重複框裡"}],["$","li","用等待安排兩個姿勢的節奏",{"children":"用等待安排兩個姿勢的節奏"}],["$","li","預測回合數與造型切換次數",{"children":"預測回合數與造型切換次數"}],["$","li","用 Python 的 for、sleep() 分別控制回合與節奏",{"children":"用 Python 的 for、sleep() 分別控制回合與節奏"}]]}]]}]
+22:Tb35,<p>補給送達了。你來編一支慶功舞，讓機器人從 A 站好，接著 B 舉手、A 放下。</p>
+<h2>讀懂回合與節拍</h2>
+<ul>
+<li><strong>造型。</strong> 同一個機器人有 A 和 B 兩張定格照片。每換一次，舞台就顯示另一個動作。</li>
+<li><strong>重複。</strong> 裡面的動作做完整組才算一回合。B、A 各換一次，一回合切換兩次。開頭的「換成 A」放框外面。</li>
+<li><strong>等待。</strong> 加長等待會讓姿勢停得久。想看差異，一次只改回合數或等待秒數。到右側先讀「一回合是哪些動作？」與「同樣三回合，快版和慢版」。</li>
+</ul>
+<h2>跟做基準舞步</h2>
+<p>在課堂頁點「Scratch 截圖跟做」。左邊開 Scratch，右邊照 Step 1、Step 2 的紅圈找選單、積木和舞台結果。字太小就點圖放大。</p>
+<ol>
+<li>選角色，先看造型 A、B。回到程式，在綠旗下的起始 A 下面接「下一個造型、等待 0.4 秒、下一個造型、等待 0.4 秒」。</li>
+<li>把剛才四塊放進「重複 4 次」。按綠旗驗證，應該舉手四次，總共換八次，最後停回 A。</li>
+<li>回合不變，兩塊等待先都改成 0.8，再都改成 0.2。你看得出哪個比較快嗎？</li>
+<li>改成 3 回合，兩次都等 0.4。先猜切換幾次，再用右側預覽核對。</li>
+<li>選自己喜歡的回合和等候時間，替舞取名。請搭檔數幾次舉手。</li>
+</ol>
+<h2>Python 也能做一組動作</h2>
+<pre><code class="language-python">from time import sleep
+
+for _ in range(3):
+    print(&quot;姿勢 B&quot;)
+    sleep(0.8)
+    print(&quot;姿勢 A&quot;)
+    sleep(0.2)
+print(&quot;演出結束&quot;)
+</code></pre>
+<p>四行向右縮排，都在 <code>for</code> 裡面，所以每回合做一次。最後一行在外面，三回合都完成才會印。「等待共幾秒」只把 <code>sleep()</code> 的數字相加。</p>
+<h2>自己做三個任務</h2>
+<ol start="6">
+<li><strong>一長一短。</strong> 在 Scratch 讓 B 停 0.8 秒、A 停 0.2 秒，做三回合。改 <code>practice.py</code> 的 <code>rounds</code>、<code>wait_b</code>、<code>wait_a</code>，猜等待長度再執行。三回合應該共等 3 秒。</li>
+<li><strong>找出少掉的舞步。</strong> 先另存，把第二組「下一個造型 → 等待」拿到旁邊，只讓框裡剩第一組。猜三回合會停在 A 還是 B。把第二組放回後重測。</li>
+<li><strong>一樣久但跳得更密。</strong> 做三回合、兩塊都等 0.4；再做六回合、兩塊都等 0.2。兩支舞總等待都約 2.4 秒，請搭檔猜你在哪一支舞舉手更多次。</li>
+</ol>
+<p>Mac 用 <code>python3 practice.py</code>，Windows 用 <code>py -3 practice.py</code>。交 <code>.sb3</code> 和節拍表，寫上回合數、B 等幾秒、A 等幾秒、換了幾次。</p>
+14:["$","div",null,{"className":"lesson-content","children":[["$","section",null,{"className":"section-box","id":"experiment","children":[["$","p",null,{"className":"kicker ink-kicker","children":"先猜一猜"}],["$","h2",null,{"children":"互動實驗"}],false,false,["$","$L21",null,{}],false]}],["$","section",null,{"className":"section-box","id":"student","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"動手做"}],["$","a",null,{"href":"/blabz-coding-academy/materials/03/student-guide.md","download":true,"children":"下載講義 ↓"}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$22"}}]]}],["$","section",null,{"className":"section-box","id":"python","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"Python 對照"}],["$","a",null,{"href":"/blabz-coding-academy/materials/03/comparison.py","download":true,"children":"下載程式 ↓"}]]}],["$","p",null,{"children":"先讀程式開頭的說明。下載後，從檔案所在資料夾開啟終端機，再輸入適合你的指令。"}],["$","ul",null,{"className":"python-commands","children":[["$","li",null,{"children":["macOS ",["$","code",null,{"children":"python3 comparison.py"}]]}],["$","li",null,{"children":["Windows ",["$","code",null,{"children":"py -3 comparison.py"}],"，也可用 ",["$","code",null,{"children":"python comparison.py"}]]}]]}],false,["$","details",null,{"className":"material-details","children":[["$","summary",null,{"children":"閱讀 Python 程式"}],["$","pre",null,{"children":["$","code",null,{"children":"\"\"\"Scratch 用「重複」和「等待」讓兩個造型輪流出現。\nPython 用 for 重做縮排的動作。這裡印出姿勢名稱。\nsleep 會暫停目前的 Python 程式。Scratch 的其他腳本還能繼續動。\n\"\"\"\n\nfrom time import sleep\n\n\ndef dance(rounds=4, delay=0.4, wait=sleep, show=print):\n    show(\"起始姿勢 A\")\n    for number in range(1, rounds + 1):\n        show(f\"第 {number} 回合：姿勢 B\")\n        wait(delay)\n        show(f\"第 {number} 回合：姿勢 A\")\n        wait(delay)\n\n\nif __name__ == \"__main__\":\n    dance()\n"}]}]]}],["$","p",null,{"className":"material-details","children":[["$","a",null,{"href":"/blabz-coding-academy/materials/03/practice.py","download":true,"children":"取 Python 練習檔 ↓"}],"。先跑原版，再依講義修改並重跑。"]}]]}],["$","section",null,{"className":"section-box","id":"quiz","children":[["$","h2",null,{"children":"小測驗"}],["$","p",null,{"children":"選好四題，再按「看看答案」。"}],["$","$L23",null,{"questions":[{"id":"03-1","prompt":"重複 4 次的框裡有兩塊換造型，總共換幾次？","choices":["4 次","8 次","2 次"],"answer":1,"explanation":"每回合 2 次，4 回合共 8 次。"},{"id":"03-2","prompt":"少放了等待，最可能看見什麼？","choices":["每次姿勢停很久","綠旗無法按","姿勢換太快，難看清楚"],"answer":2,"explanation":"等待讓每個姿勢留在舞台上一段時間。"},{"id":"03-3","prompt":"哪一塊應放在重複框前，讓綠旗先回到起始姿勢？","choices":["換成 A 站好","等待 0.4 秒","下一個造型"],"answer":0,"explanation":"明確選 A 可以把每次起點設成同一個姿勢。"},{"id":"03-4","prompt":"Python 用 for 重複四回合。把每次 sleep() 改長，什麼會改變？","choices":["一共做幾回合","等候的總時間","每回合印出幾個姿勢"],"answer":1,"explanation":"每次等待變長，所以總時間也變長。for 的回合數和縮排在裡面的動作都維持相同。"}]}]]}],"$L24"]}]
+15:["$","nav",null,{"className":"lesson-pagination","aria-label":"切換課程","children":[["$","$L4",null,{"href":"/lessons/02","children":["← ","02"," ","鍵盤控制角色"]}],["$","$L4",null,{"href":"/lessons/04","children":["04"," ","迷宮遊戲"," →"]}]]}]
+16:["$","script","script-0",{"src":"/blabz-coding-academy/_next/static/chunks/2ybrsgzlyv__-.js","async":true}]
+17:["$","$L25",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","section",null,{"className":"section-box","id":"homework","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"回家練習"}],["$","a",null,{"href":"/blabz-coding-academy/materials/03/homework.md","download":true,"children":"下載作業 ↓"}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"<p>預計 20–30 分鐘。新做一支四回合的舞，和你的課堂版比一比。</p>\n<ol>\n<li>先規劃兩版。版本甲讓 B、A 都等 0.4 秒。版本乙讓 B 等 0.8 秒、A 等 0.2 秒。先算兩版的總等待與切換次數。</li>\n<li>用 Scratch 播放兩版，確認 B 出現四次。到右側用預覽或改 <code>practice.py</code> 檢查等待數值，重跑後數兩個姿勢出現幾次。</li>\n<li>選一版當正式作品，寫一句理由。加分挑戰是在重複框後接「說 [演出結束] 2 秒」，確定只出現一次。</li>\n</ol>\n<p>交一個 <code>.sb3</code> 與兩版的比較表。寫上回合數、B 等待、A 等待、總等待與切換次數。</p>\n"}}]]}]
+26:null
+20:true
+8:C
+1f:0
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+18:"$undefined"
