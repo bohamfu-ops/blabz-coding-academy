@@ -1,0 +1,99 @@
+1:"$Sreact.fragment"
+2:"/blabz-coding-academy/_next/static/chunks/08mika-44sn50.js"
+3:"/blabz-coding-academy/_next/static/chunks/2ybrsgzlyv__-.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","style"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"shell lesson theme-01","children":[["$","nav",null,{"className":"breadcrumbs","aria-label":"所在位置","children":[["$","$L4",null,{"href":"/#lessons","children":"課程地圖"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"children":["第 ","01"," 堂"]}]]}],["$","header",null,{"className":"lesson-banner","children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker ink-kicker","children":["LESSON ","01 / 開場"," · ",120," 分鐘"]}],["$","h1",null,{"children":"讓角色開口說話"}],["$","p",null,{"children":["今日作品｜",["$","strong",null,{"children":"自我介紹動畫"}]]}],["$","ul",null,{"className":"topic-list","children":[["$","li","角色",{"children":"角色"}],["$","li","舞台",{"children":"舞台"}],["$","li","綠旗事件",{"children":"綠旗事件"}],["$","li","循序執行",{"children":"循序執行"}]]}]]}],["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 56 56","fill":"none","stroke":"currentColor","strokeWidth":"2.4","strokeLinecap":"round","strokeLinejoin":"round","children":[[["$","path",null,{"d":"M9 44V11m0 3c11-9 24 7 38-2v21c-14 9-27-7-38 2"}],["$","path",null,{"d":"m24 20 10 5-10 5Z","fill":"currentColor"}]],false,false,false]}]]}],["$","nav",null,{"className":"lesson-nav","aria-label":"課堂章節","children":[["$","a",null,{"href":"#experiment","children":"開始示範"}],["$","a",null,{"href":"#student","children":"動手做"}],["$","a",null,{"href":"#python","children":"Python 對照"}],["$","a",null,{"href":"#quiz","children":"小測驗"}],["$","a",null,{"href":"#homework","children":"回家練習"}],["$","a",null,{"href":"/blabz-coding-academy/side-by-side/index.html?lesson=01","children":"雙視窗任務卡 ↗"}],["$","a",null,{"href":"/blabz-coding-academy/side-by-side/index.html?lesson=01&view=practice","children":"Scratch 截圖跟做 ↗"}]]}],["$","div",null,{"className":"lesson-layout","children":[["$","aside",null,{"className":"sidebar","children":[["$","div",null,{"className":"side-box","children":[["$","h2",null,{"children":"作品下載"}],[["$","a","starter",{"className":"download","href":"/blabz-coding-academy/scratch/01/starter.sb3","download":true,"children":[["$","span",null,{"children":[["$","strong",null,{"children":"起始檔"}],["$","small",null,{"children":["從第一段積木開始"," · .sb3"]}]]}],["$","span",null,{"aria-hidden":"true","children":"↓"}]]}],["$","a","hints",{"className":"download","href":"/blabz-coding-academy/scratch/01/hints.sb3","download":true,"children":["$Lf","$L10"]}],"$L11"],"$L12"]}],"$L13"]}],"$L14"]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"01","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lessons","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","precedence":"next"}],["$","script","script-0",{"src":"/blabz-coding-academy/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"zh-Hant-TW","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要內容"}],["$","header",null,{"className":"masthead","children":["$","div",null,{"className":"shell mast-inner","children":[["$","$L4",null,{"className":"wordmark","href":"/","children":[["$","span",null,{"className":"logo-mark","aria-hidden":"true","children":"↳"}],["$","span",null,{"children":"Coding Academy"}]]}],["$","$L4",null,{"className":"header-link","href":"/#lessons","children":["課程地圖 ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"shell footer","children":[["$","strong",null,{"children":"Coding Academy"}],["$","span",null,{"children":"Scratch → Python · 程式入門教材"}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"讓角色開口說話｜Coding Academy"}],["$","meta","1",{"name":"description","content":"四堂程式入門課。從 Scratch 積木開始，試著用 Python 表達同一個想法。"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$8"}},"a":"$@1f","u":"$@20","b":"xtcF4BYXpszHqPHWoJDMH"}
+21:I[45022,["$2","$3"],"IntroDemo"]
+23:I[48595,["$2","$3"],"Quiz"]
+25:I[97367,["$2"],"OutletBoundary"]
+f:["$","span",null,{"children":[["$","strong",null,{"children":"提示檔"}],["$","small",null,{"children":["卡住時看下一步"," · .sb3"]}]]}]
+10:["$","span",null,{"aria-hidden":"true","children":"↓"}]
+11:["$","a","solution",{"className":"download","href":"/blabz-coding-academy/scratch/01/solution.sb3","download":true,"children":[["$","span",null,{"children":[["$","strong",null,{"children":"解答檔"}],["$","small",null,{"children":["完成後對照完整作品"," · .sb3"]}]]}],["$","span",null,{"aria-hidden":"true","children":"↓"}]]}]
+12:["$","a",null,{"className":"scratch-link","href":"https://scratch.mit.edu/projects/editor/","target":"_blank","rel":"noreferrer","children":["開啟 Scratch 編輯器 ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":"（新分頁）"}]]}]
+13:["$","div",null,{"className":"side-box objectives","children":[["$","h2",null,{"children":"這堂課你會"}],["$","ul",null,{"children":[["$","li","分辨角色和舞台",{"children":"分辨角色和舞台"}],["$","li","用綠旗啟動一串積木",{"children":"用綠旗啟動一串積木"}],["$","li","安排說話與滑行的順序",{"children":"安排說話與滑行的順序"}],["$","li","用 Python 的 print() 顯示台詞並交換順序",{"children":"用 Python 的 print() 顯示台詞並交換順序"}]]}]]}]
+22:Tcee,<p>你是阿波的配音導演。第一個作品要讓它先打招呼、滑到右邊，再說出你設計的台詞。</p>
+<h2>看懂三個觀念再開演</h2>
+<ol>
+<li><strong>角色是表演的人，舞台是表演的地方。</strong> 選「阿波」會看到它的積木。點綠旗可以啟動接在旗子下的動作。</li>
+<li><strong>接在哪裡，決定何時發生。</strong> 同一串積木先做上面，再做下面。「說 2 秒」會先停在原地給你看泡泡。</li>
+<li><strong>先預測，只改一處，再跑。</strong> 只換文字會換台詞。交換兩塊積木會改畫面的順序。每次開始先回到原本的起點，這樣比較容易檢查。</li>
+</ol>
+<p>在右側的「先看講解與範例」，試著預測「先說還是先滑？」再翻開解析。你也可以先在紙上排四張卡「回左邊 → 說第一句 → 滑到右邊 → 說第二句」。把最後一句換到滑行前，猜泡泡會在哪。</p>
+<h2>跟做原本的動畫</h2>
+<p>在課堂頁點「Scratch 截圖跟做」。左邊開 Scratch，右邊照 Step 1、Step 2 的紅圈找選單、積木和舞台結果。字太小就點圖放大。</p>
+<table>
+<thead>
+<tr>
+<th>卡</th>
+<th>Scratch 做什麼</th>
+<th>看到什麼才過關</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1｜綠旗</td>
+<td>把 x 改成 50，再按綠旗。</td>
+<td>阿波回到 x = -125 的左邊起點。</td>
+</tr>
+<tr>
+<td>2｜第一句</td>
+<td>從紫色「外觀」接「說 2 秒」。</td>
+<td>阿波在左邊開口。</td>
+</tr>
+<tr>
+<td>3｜滑行</td>
+<td>接「滑行到 x、y」，設 0.8 秒、x = 105、y = -30。</td>
+<td>先說再滑到右邊。</td>
+</tr>
+<tr>
+<td>4｜第二句</td>
+<td>在滑行下面再接一句「說 2 秒」。</td>
+<td>右邊出現第二個泡泡。</td>
+</tr>
+<tr>
+<td>5｜配音</td>
+<td>把最後一句換成你自己的招牌台詞。</td>
+<td>搭檔能說出你改了哪一句。</td>
+</tr>
+</tbody></table>
+<h2>看看 Python 怎麼寫</h2>
+<pre><code class="language-python">print(&quot;嗨，我是阿波！&quot;)
+print(&quot;往右滑到 (105, -30)&quot;)
+print(&quot;補給隊出發！&quot;)
+</code></pre>
+<p><code>print()</code> 把引號裡的字寫到終端機。執行時會依序出現三行。你能先讀出最後一行，再猜如果把它放到滑行提示上方會怎樣嗎？Scratch 真的會滑，這段 Python 會印出給讀者看的移動提示。</p>
+<h2>自己做三個任務</h2>
+<ol start="6">
+<li><strong>獨立做結尾。</strong> 加一句道別。取 <code>practice.py</code> 先跑一次，再在最後加 <code>print(&quot;下次見！&quot;)</code>。Mac 在終端機用 <code>python3 practice.py</code>，Windows 用 <code>py -3 practice.py</code>。存檔重跑，核對第四行。</li>
+<li><strong>修泡泡的位置。</strong> 先另存一份。把介紹興趣的那句放到滑行前，觀察位置，再放回滑行後。Python 也交換同兩行、看輸出、修回來。</li>
+<li><strong>設計謝幕。</strong> 自選滑回左邊道別，或留在右邊多說一句暗號。請搭檔按兩次綠旗，猜出哪個動作是你加的。</li>
+</ol>
+<p>交 <code>.sb3</code>，再附上修改過的 Python 檔或終端機輸出。請搭檔確認兩次都從左邊出發。如果要看 <code>hints.sb3</code>，先存自己的作品。</p>
+14:["$","div",null,{"className":"lesson-content","children":[["$","section",null,{"className":"section-box","id":"experiment","children":[["$","p",null,{"className":"kicker ink-kicker","children":"先猜一猜"}],["$","h2",null,{"children":"第一堂示範｜讓阿波開口"}],["$","$L21",null,{}],false,false,false]}],["$","section",null,{"className":"section-box","id":"student","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"動手做"}],["$","a",null,{"href":"/blabz-coding-academy/materials/01/student-guide.md","download":true,"children":"下載講義 ↓"}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$22"}}]]}],["$","section",null,{"className":"section-box","id":"python","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"Python 對照"}],["$","a",null,{"href":"/blabz-coding-academy/materials/01/comparison.py","download":true,"children":"下載程式 ↓"}]]}],["$","p",null,{"children":"先讀程式開頭的說明。下載後，從檔案所在資料夾開啟終端機，再輸入適合你的指令。"}],["$","ul",null,{"className":"python-commands","children":[["$","li",null,{"children":["macOS ",["$","code",null,{"children":"python3 comparison.py"}]]}],["$","li",null,{"children":["Windows ",["$","code",null,{"children":"py -3 comparison.py"}],"，也可用 ",["$","code",null,{"children":"python comparison.py"}]]}]]}],["$","p",null,{"children":"先跑一次，再改一句引號裡的台詞。存檔重跑，找找哪一行變了。"}],["$","details",null,{"className":"material-details","children":[["$","summary",null,{"children":"閱讀 Python 程式"}],["$","pre",null,{"children":["$","code",null,{"children":"# 用 print() 把引號裡的文字顯示在終端機，從第一行往下做。\n# Scratch 點綠旗才會跑這串積木，Python 則從執行這個檔案開始。\n# 中間那行只會顯示移動提示，沒有滑行或停留的效果。\n\nprint(\"嗨，我是阿波！\")\nprint(\"往右滑到 (105, -30)\")\nprint(\"我喜歡畫畫！\")\n"}]}]]}],["$","p",null,{"className":"material-details","children":[["$","a",null,{"href":"/blabz-coding-academy/materials/01/practice.py","download":true,"children":"取 Python 練習檔 ↓"}],"。先跑原版，再依講義修改並重跑。"]}]]}],["$","section",null,{"className":"section-box","id":"quiz","children":[["$","h2",null,{"children":"小測驗"}],["$","p",null,{"children":"選好四題，再按「看看答案」。"}],["$","$L23",null,{"questions":[{"id":"01-1","prompt":"哪一個是背景？","choices":["舞台的背景圖","阿波的台詞","綠旗"],"answer":0,"explanation":"舞台顯示背景，阿波是可以移動的角色。"},{"id":"01-2","prompt":"哪個動作會啟動接在綠旗下的積木？","choices":["按空白鍵","點綠旗","換背景"],"answer":1,"explanation":"綠旗事件收到點擊後，才開始跑下面的積木。"},{"id":"01-3","prompt":"Scratch 先接「說你好」再接「說再見」。Python 也把印出「你好」的 print() 放在上面。兩邊哪句先出現？","choices":["再見","一起出現","你好"],"answer":2,"explanation":"Scratch 同一串積木與這個 Python 程式都從上往下做。"},{"id":"01-4","prompt":"為什麼要在綠旗下面先移動到起點？","choices":["每次開始的位置一致","讓背景變色","讓聲音變大"],"answer":0,"explanation":"重跑時角色可能留在上一輪終點，先移回起點就能從同一處開始。"}]}]]}],"$L24"]}]
+15:["$","nav",null,{"className":"lesson-pagination","aria-label":"切換課程","children":[["$","$L4",null,{"href":"/#lessons","children":"← 課程地圖"}],["$","$L4",null,{"href":"/lessons/02","children":["02"," ","鍵盤控制角色"," →"]}]]}]
+16:["$","script","script-0",{"src":"/blabz-coding-academy/_next/static/chunks/2ybrsgzlyv__-.js","async":true}]
+17:["$","$L25",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","section",null,{"className":"section-box","id":"homework","children":[["$","div",null,{"className":"heading-with-link","children":[["$","h2",null,{"children":"回家練習"}],["$","a",null,{"href":"/blabz-coding-academy/materials/01/homework.md","download":true,"children":"下載作業 ↓"}]]}],["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"<p>預計 20–30 分鐘。先另存課堂作品，再做一個和課堂版本不同的謝幕。</p>\n<ol>\n<li>選一個謝幕版本。可以在右側說「明天見！」後滑回左邊，也可以先滑回左邊再道別。</li>\n<li>先用四或五張紙條排動作，標出道別泡泡要出現的位置。在 Scratch 接好，按兩次綠旗。有一輪起點不一樣就檢查起點積木。</li>\n<li>在 <code>practice.py</code> 加道別與移動提示。用 <code>print()</code> 的位置模仿 Scratch 的順序。先猜倒數兩行會怎麼排，再存檔執行。</li>\n<li>加分挑戰。把倒數兩塊積木交換，寫下泡泡位置的差異，再選一個你想保留的版本。</li>\n</ol>\n<p>交 <code>.sb3</code>、Python 檔或輸出截圖，並回答「我把道別接在哪裡，怎麼知道它出現在對的位置？」</p>\n"}}]]}]
+26:null
+20:true
+8:C
+1f:0
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+18:"$undefined"

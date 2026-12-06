@@ -1,3 +1,3 @@
 :HL["/blabz-coding-academy/_next/static/chunks/152gexjtje2_m.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"j4Dl5WTM8QoFjcH2vvlGR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xtcF4BYXpszHqPHWoJDMH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
