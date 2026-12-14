@@ -46,8 +46,10 @@ th{background:var(--soft)}
 figure{margin:14px 0;text-align:center}
 figcaption{color:var(--muted);font-size:14px}
 svg{max-width:100%;height:auto}
-.sol{display:none;background:#f7faf5;border:1px solid #cfe3c8;border-left:5px solid var(--ok);border-radius:10px;padding:14px 18px;margin-top:14px}
-body.show-sol .sol{display:block}
+.sol{background:#f7faf5;border:1px solid #cfe3c8;border-left:5px solid var(--ok);border-radius:10px;padding:10px 18px;margin-top:14px}
+details.sol>summary{cursor:pointer;font-weight:800;color:var(--ok);padding:4px 0;list-style-position:outside}
+details.sol>summary:hover{text-decoration:underline}
+#savedNote{color:var(--muted);font-size:14px}
 .sol .ans{font-weight:800;color:var(--ok);font-size:18px}
 .sol ol,.sol ul{margin:6px 0;padding-left:22px}
 .result{display:none;background:#101826;color:#fff;border-radius:16px;padding:22px;margin:20px 0}
@@ -90,18 +92,20 @@ footer{color:var(--muted);text-align:center;padding:28px 18px 44px;font-size:14p
   <span id="timer">60:00</span>
   <button id="startBtn" class="primary" type="button">開始計時</button>
   <button id="gradeBtn" class="primary" type="button">交卷計分</button>
-  <button id="solBtn" type="button">顯示詳解（老師用）</button>
+  <button id="solBtn" type="button">全部展開詳解</button>
+  <button id="clearBtn" type="button">清除作答</button>
   <button type="button" onclick="window.print()">列印考卷</button>
 </div></div>
 
 <main class="wrap">
   <section class="card">
     <div class="student">
-      <label>姓名<input type="text" placeholder="請輸入姓名"></label>
-      <label>學校／班級<input type="text" placeholder="例如：○○國小 六年○班"></label>
-      <label>日期<input type="text" placeholder="年／月／日"></label>
+      <label>姓名<input type="text" class="student-field" data-key="name" placeholder="請輸入姓名"></label>
+      <label>學校／班級<input type="text" class="student-field" data-key="school" placeholder="例如：○○國小 六年○班"></label>
+      <label>日期<input type="text" class="student-field" data-key="date" placeholder="年／月／日"></label>
     </div>
-    <p class="note"><b>作答說明：</b>先按「開始計時」再作答。選擇題點選答案，填充題在空格輸入數字（不需寫單位），應用題請在作答區寫出完整算式。按「交卷計分」後會顯示分數與逐題詳解；應用題請對照詳解後自評給分。建議先挑會的題目寫，長題目先圈出已知條件、未知量與單位。</p>
+    <p class="note"><b>作答說明：</b>先按「開始計時」再作答。選擇題點選答案，填充題在空格輸入數字（不需寫單位），應用題請在作答區寫出完整算式。每一題下方都有摺疊的「詳解與解答」，寫完再點開對照；最下面有答案總表可以一次對答案。按「交卷計分」會顯示分數，應用題請對照詳解後自評給分。<b>你的作答會自動儲存在這台裝置的瀏覽器裡，關掉頁面再打開還會在。</b>建議先挑會的題目寫，長題目先圈出已知條件、未知量與單位。</p>
+  <p id="savedNote"></p>
   </section>
 
   <div class="result" id="resultBox"></div>
@@ -115,9 +119,12 @@ footer{color:var(--muted);text-align:center;padding:28px 18px 44px;font-size:14p
   <h2>三、計算與應用題 <span class="pts">每題 10 分，共 30 分，請寫出算式與過程</span></h2>
   <section class="card" id="appSection"></section>
 
-  <section class="card sol" id="answerKey" style="display:none">
-    <h2 style="margin-top:0">答案總表</h2>
-    <p id="keyText"></p>
+  <h2>四、對答案 <span class="pts">答案總表</span></h2>
+  <section class="card">
+    <details class="sol" id="answerKey">
+      <summary>點開對答案（全部 19 題答案總表）</summary>
+      <p id="keyText"></p>
+    </details>
   </section>
 </main>
 
@@ -222,7 +229,7 @@ const APP = [
 ];
 
 const letters=["A","B","C","D"];
-function solHTML(sol,ans){return `<div class="sol"><div class="ans">解答：${ans}</div><b>詳解</b><div>${sol}</div></div>`}
+function solHTML(sol,ans){return `<details class="sol"><summary>詳解與解答（點開）</summary><div class="ans">解答：${ans}</div><b>詳解</b><div>${sol}</div></details>`}
 document.getElementById("choiceSection").innerHTML = CHOICE.map((it,i)=>`
 <div class="q" data-type="choice" data-index="${i}">
   <div class="qhead"><span class="qno">${i+1}</span><span class="qpts">4 分</span></div>
@@ -244,7 +251,7 @@ document.getElementById("appSection").innerHTML = APP.map((it,i)=>`
   <div class="qtext">${it.q}</div>
   <textarea placeholder="在這裡寫算式與作答過程……"></textarea>
   ${solHTML(it.sol,it.ans)}
-  <div class="sol selfscore"><label>對照詳解後自評給分（0–10 分）：<input type="number" class="self" min="0" max="10" step="1" value="0" style="width:80px"></label></div>
+  <div class="selfscore"><label>對照詳解後自評給分（0–10 分）：<input type="number" class="self" min="0" max="10" step="1" value="0" style="width:80px"></label></div>
 </div>`).join("");
 
 document.getElementById("keyText").innerHTML =
@@ -259,15 +266,15 @@ startBtn.onclick=()=>{
   if(timerId){clearInterval(timerId);timerId=null;startBtn.textContent="繼續計時";return}
   startBtn.textContent="暫停計時";
   timerId=setInterval(()=>{remain--;timerEl.textContent=fmt(Math.max(remain,0));
+    if(remain%5===0&&typeof saveAnswers==="function")saveAnswers();
     if(remain<=0){clearInterval(timerId);timerId=null;alert("時間到！請按「交卷計分」。")}},1000);
 };
 const solBtn=document.getElementById("solBtn");
-if(!new URLSearchParams(location.search).has("teacher"))solBtn.style.display="none";
+let allOpen=false;
 solBtn.onclick=()=>{
-  document.body.classList.toggle("show-sol");
-  const on=document.body.classList.contains("show-sol");
-  document.getElementById("answerKey").style.display=on?"block":"none";
-  solBtn.textContent=on?"隱藏詳解":"顯示詳解（老師用）";
+  allOpen=!allOpen;
+  document.querySelectorAll("details.sol").forEach(d=>d.open=allOpen);
+  solBtn.textContent=allOpen?"全部收起詳解":"全部展開詳解";
 };
 function norm(v){return v.replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-65248)).replace(/[,，\s%％元]/g,"").trim()}
 function grade(){
@@ -296,17 +303,62 @@ function grade(){
     let v=Math.min(10,Math.max(0,Number(inp.value)||0));inp.value=v;selfTotal+=v;
   });
   const total=Math.round((score+selfTotal)*10)/10;
-  document.body.classList.add("graded","show-sol");
-  document.getElementById("answerKey").style.display="block";
-  solBtn.textContent="隱藏詳解";
+  document.body.classList.add("graded");
   const level=total>=85?"一線私中競爭區間，繼續練速度與穩定度":total>=70?"基礎扎實，針對錯題單元補強後很有機會":total>=55?"觀念有缺口，先補高頻單元再練模擬卷":"先回到五、六年級課內基礎，逐單元打底再衝刺";
   document.getElementById("resultBox").innerHTML=
    `你的分數<br><b>${total} / 100 分</b><br>`+
    `選擇題答對 ${choiceRight}／10 題，填充題全對 ${fillRight}／6 題，應用題自評 ${selfTotal}／30 分。<br>`+
-   `<span style="color:#c7d2e0">${level}。請逐題看下方詳解，把錯題的單元記下來，那就是下一步要補的地方。應用題自評分數修改後，再按一次「交卷計分」即可更新總分。</span>`;
+   `<span style="color:#c7d2e0">${level}。請逐題點開題目下方的詳解，把錯題的單元記下來，那就是下一步要補的地方。應用題自評分數修改後，再按一次「交卷計分」即可更新總分。</span>`;
   document.getElementById("resultBox").scrollIntoView({behavior:"smooth"});
 }
 document.getElementById("gradeBtn").onclick=grade;
+
+// ---- 作答自動儲存（localStorage，關掉頁面再打開還在）----
+const SAVE_KEY="blabz-private-math-exam-v1";
+const savedNote=document.getElementById("savedNote");
+function collectAnswers(){
+  const data={student:{},choice:{},fill:[],app:[],self:[],remain:remain,savedAt:new Date().toISOString()};
+  document.querySelectorAll(".student-field").forEach(el=>data.student[el.dataset.key]=el.value);
+  CHOICE.forEach((_,i)=>{const c=document.querySelector(`input[name=c${i}]:checked`);data.choice[i]=c?c.value:null});
+  document.querySelectorAll("input.fill").forEach(el=>data.fill.push(el.value));
+  document.querySelectorAll("#appSection textarea").forEach(el=>data.app.push(el.value));
+  document.querySelectorAll("input.self").forEach(el=>data.self.push(el.value));
+  return data;
+}
+let saveTimer=null;
+function saveAnswers(){
+  try{
+    localStorage.setItem(SAVE_KEY,JSON.stringify(collectAnswers()));
+    const t=new Date();
+    savedNote.textContent="作答已自動儲存於這台裝置（"+t.toLocaleTimeString("zh-TW",{hour12:false})+"），關掉頁面再打開還會在。";
+  }catch(e){savedNote.textContent="此瀏覽器無法儲存作答，請勿關閉頁面。"}
+}
+function queueSave(){clearTimeout(saveTimer);saveTimer=setTimeout(saveAnswers,400)}
+function restoreAnswers(){
+  let raw=null;
+  try{raw=localStorage.getItem(SAVE_KEY)}catch(e){}
+  if(!raw)return;
+  let data;try{data=JSON.parse(raw)}catch(e){return}
+  document.querySelectorAll(".student-field").forEach(el=>{if(data.student&&data.student[el.dataset.key])el.value=data.student[el.dataset.key]});
+  CHOICE.forEach((_,i)=>{const v=data.choice?data.choice[i]:null;
+    if(v!==null&&v!==undefined){const r=document.querySelector(`input[name=c${i}][value="${v}"]`);if(r)r.checked=true}});
+  document.querySelectorAll("input.fill").forEach((el,i)=>{if(data.fill&&data.fill[i])el.value=data.fill[i]});
+  document.querySelectorAll("#appSection textarea").forEach((el,i)=>{if(data.app&&data.app[i])el.value=data.app[i]});
+  document.querySelectorAll("input.self").forEach((el,i)=>{if(data.self&&data.self[i]!==undefined)el.value=data.self[i]});
+  if(typeof data.remain==="number"&&data.remain>0&&data.remain<3600){
+    remain=data.remain;timerEl.textContent=fmt(remain);startBtn.textContent="繼續計時";
+  }
+  savedNote.textContent="已還原上次儲存的作答。繼續寫會自動更新儲存；要重新開始請按上方「清除作答」。";
+}
+document.addEventListener("input",queueSave);
+document.addEventListener("change",queueSave);
+window.addEventListener("beforeunload",saveAnswers);
+document.getElementById("clearBtn").onclick=()=>{
+  if(!confirm("確定要清除全部作答、重新開始嗎？"))return;
+  try{localStorage.removeItem(SAVE_KEY)}catch(e){}
+  location.reload();
+};
+restoreAnswers();
 </script>
 </body>
 </html>
