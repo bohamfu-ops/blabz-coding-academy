@@ -262,6 +262,7 @@ startBtn.onclick=()=>{
     if(remain<=0){clearInterval(timerId);timerId=null;alert("時間到！請按「交卷計分」。")}},1000);
 };
 const solBtn=document.getElementById("solBtn");
+if(!new URLSearchParams(location.search).has("teacher"))solBtn.style.display="none";
 solBtn.onclick=()=>{
   document.body.classList.toggle("show-sol");
   const on=document.body.classList.contains("show-sol");
